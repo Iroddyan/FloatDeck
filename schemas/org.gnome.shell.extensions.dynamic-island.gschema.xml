@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.dynamic-island"
+          path="/org/gnome/shell/extensions/dynamic-island/">
+
+    <!-- Idle capsule -->
+    <key name="idle-enabled" type="b"><default>false</default></key>
+    <key name="idle-show-time" type="b"><default>true</default></key>
+    <key name="idle-show-unread" type="b"><default>true</default></key>
+    <key name="idle-show-modes" type="b">
+      <default>true</default>
+      <summary>Show small glyphs in the idle capsule while Keep awake or Do not disturb is on</summary>
+    </key>
+    <key name="capsule-width" type="i"><default>126</default><range min="60" max="300"/></key>
+    <key name="capsule-height" type="i"><default>36</default><range min="22" max="60"/></key>
+
+    <!-- Position and size -->
+    <key name="top-margin" type="i"><default>8</default><range min="0" max="120"/></key>
+    <key name="notif-width" type="i"><default>380</default><range min="240" max="700"/></key>
+    <key name="media-width" type="i"><default>400</default><range min="280" max="700"/></key>
+    <key name="osd-width" type="i"><default>300</default><range min="220" max="500"/></key>
+
+    <!-- Timing (seconds) -->
+    <key name="notif-seconds" type="d"><default>4.5</default><range min="1.0" max="60.0"/></key>
+    <key name="critical-seconds" type="d"><default>9.0</default><range min="1.0" max="120.0"/></key>
+    <key name="media-seconds" type="d"><default>5.0</default><range min="1.0" max="60.0"/></key>
+    <key name="osd-seconds" type="d"><default>1.6</default><range min="0.5" max="10.0"/></key>
+    <key name="drive-seconds" type="d"><default>3.5</default><range min="1.0" max="30.0"/></key>
+
+    <!-- Behaviour -->
+    <key name="queue-notifications" type="b"><default>true</default></key>
+    <key name="media-popups" type="b"><default>true</default></key>
+    <key name="media-on-pause" type="b"><default>false</default></key>
+    <key name="show-app-name" type="b"><default>false</default></key>
+    <key name="springy" type="b"><default>false</default></key>
+    <key name="show-in-fullscreen" type="b"><default>false</default></key>
+
+    <!-- Top bar & One UI panels -->
+    <key name="topbar-enabled" type="b"><default>true</default></key>
+    <key name="topbar-transparent" type="b"><default>true</default></key>
+    <key name="topbar-clock" type="b"><default>true</default></key>
+    <key name="topbar-date" type="b"><default>true</default></key>
+    <key name="topbar-pills" type="b"><default>true</default></key>
+    <key name="topbar-hide-activities" type="b"><default>true</default></key>
+    <key name="topbar-oneui-panels" type="b">
+      <default>true</default>
+      <summary>Use floating One UI Quick Settings, Notification shade, and Calendar</summary>
+    </key>
+    <key name="topbar-notif-pill" type="b">
+      <default>true</default>
+      <summary>Show a dedicated One UI notifications capsule in the top-right bar</summary>
+    </key>
+    <key name="panel-device-name" type="s">
+      <default>''</default>
+      <summary>Optional custom device card title (empty = auto-detect hardware name)</summary>
+    </key>
+
+    <!-- Quick Settings layout -->
+    <key name="qs-compact" type="b">
+      <default>false</default>
+      <summary>Open Quick Settings in the compact view</summary>
+    </key>
+    <key name="qs-tile-order" type="as">
+      <default>['dark', 'nightlight', 'dnd', 'awake', 'orientation', 'vpn', 'screenshot', 'record']</default>
+      <summary>Order of the Quick Settings tiles</summary>
+    </key>
+    <key name="qs-tiles-hidden" type="as">
+      <default>[]</default>
+      <summary>Tiles hidden from Quick Settings</summary>
+    </key>
+    <key name="qs-compact-tiles" type="as">
+      <default>['dnd', 'awake']</default>
+      <summary>Tiles that stay visible in the compact view</summary>
+    </key>
+
+    <!-- Appearance -->
+    <key name="corner-radius" type="i"><default>0</default><range min="0" max="40"/></key>
+    <key name="font-family" type="s"><default>''</default></key>
+  </schema>
+</schemalist>

@@ -1,0 +1,9 @@
+{
+  "uuid": "floatdeck@iroddyan",
+  "name": "FloatDeck",
+  "description": "Dynamic Island-style notifications, media and OSD pill with One UI top bar and floating panels.",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.dynamic-island",
+  "session-modes": ["user"],
+  "version": 16
+}
